@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="616" viewBox="0 0 860 616" role="img" aria-label="MCP Token-Tax Receipt">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0d1117"/>
+<stop offset="100%" stop-color="#090c10"/>
+</linearGradient>
+<style>
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;}
+.title{font-size:22px;font-weight:700;fill:#f0f6fc;letter-spacing:1.2px;}
+.sub{font-size:12px;fill:#8b949e;}
+.kpi-lbl{font-size:10px;fill:#8b949e;letter-spacing:0.8px;}
+.kpi-val{font-size:20px;font-weight:700;fill:#f0f6fc;}
+.srv{font-size:13px;fill:#e6edf3;font-weight:600;}
+.srv-meta{font-size:11px;fill:#8b949e;}
+.val{font-size:12px;fill:#c9d1d9;}
+.sec{font-size:11px;font-weight:700;fill:#8b949e;letter-spacing:1px;}
+.tip{font-size:12px;fill:#e6edf3;}
+</style>
+</defs>
+<rect width="860" height="616" rx="14" fill="url(#bgGrad)"/>
+<rect x="16" y="16" width="828" height="584" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+<text x="42" y="58" class="mono title">MCP TOKEN-TAX RECEIPT</text>
+<text x="42" y="78" class="mono sub">Silent ~est input tokens burned on every turn before you type a word</text>
+<rect x="720" y="34" width="98" height="54" rx="8" fill="#db6d28" fill-opacity="0.16" stroke="#db6d28" stroke-width="1.5"/>
+<text x="769" y="52" text-anchor="middle" class="mono kpi-lbl" fill="#db6d28">DIET GRADE</text>
+<text x="769" y="78" text-anchor="middle" class="mono" font-size="24" font-weight="700" fill="#db6d28">D</text>
+<rect x="42" y="104" width="182" height="62" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="56" y="126" class="mono kpi-lbl">~TOKENS / TURN</text>
+<text x="56" y="152" class="mono kpi-val">4,404</text>
+<rect x="240" y="104" width="182" height="62" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="254" y="126" class="mono kpi-lbl">100-TURN COST (@$3.00)</text>
+<text x="254" y="152" class="mono kpi-val">$1.32</text>
+<rect x="438" y="104" width="182" height="62" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="452" y="126" class="mono kpi-lbl">128K CONTEXT TAX</text>
+<text x="452" y="152" class="mono kpi-val">3.4%</text>
+<rect x="636" y="104" width="182" height="62" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="650" y="126" class="mono kpi-lbl">SERVERS / TOOLS</text>
+<text x="650" y="152" class="mono kpi-val">6 / 28</text>
+<text x="42" y="194" class="mono sec">PER-SERVER BREAKDOWN (~EST TOKENS / TURN)</text>
+<text x="42" y="228" class="mono srv">github</text>
+<text x="42" y="242" class="mono srv-meta">6 tools</text>
+<rect x="210" y="218" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="218" width="430.0" height="20" rx="5" fill="#f85149" fill-opacity="0.88"/>
+<text x="656" y="233" class="mono val">1,295 ~tok (29.4%)</text>
+<text x="42" y="272" class="mono srv">playwright</text>
+<text x="42" y="286" class="mono srv-meta">5 tools</text>
+<rect x="210" y="262" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="262" width="430.0" height="20" rx="5" fill="#db6d28" fill-opacity="0.88"/>
+<text x="656" y="277" class="mono val">1,295 ~tok (29.4%)</text>
+<text x="42" y="316" class="mono srv">postgres</text>
+<text x="42" y="330" class="mono srv-meta">4 tools</text>
+<rect x="210" y="306" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="306" width="205.5" height="20" rx="5" fill="#d29922" fill-opacity="0.88"/>
+<text x="656" y="321" class="mono val">619 ~tok (14.1%)</text>
+<text x="42" y="360" class="mono srv">filesystem</text>
+<text x="42" y="374" class="mono srv-meta">5 tools</text>
+<rect x="210" y="350" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="350" width="160.7" height="20" rx="5" fill="#58a6ff" fill-opacity="0.88"/>
+<text x="656" y="365" class="mono val">484 ~tok (11.0%)</text>
+<text x="42" y="404" class="mono srv">slack</text>
+<text x="42" y="418" class="mono srv-meta">4 tools</text>
+<rect x="210" y="394" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="394" width="124.8" height="20" rx="5" fill="#a371f7" fill-opacity="0.88"/>
+<text x="656" y="409" class="mono val">376 ~tok (8.5%)</text>
+<text x="42" y="448" class="mono srv">memory-plus</text>
+<text x="42" y="462" class="mono srv-meta">4 tools · REDUNDANT</text>
+<rect x="210" y="438" width="430" height="20" rx="5" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+<rect x="210" y="438" width="111.2" height="20" rx="5" fill="#f85149" fill-opacity="0.88"/>
+<text x="656" y="453" class="mono val">335 ~tok (7.6%)</text>
+<rect x="42" y="508" width="776" height="74" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="58" y="536" class="mono tip">TOP DIET MOVE: Disable server memory-plus (-335 ~tok / -7.6% per turn)</text>
+<text x="58" y="560" class="mono sub">Context tax: 32k 13.8%  |  128k 3.4%  |  200k 2.2%  |  Payload: 14,830 B  |  mcp-diet (demo)</text>
+</svg>
