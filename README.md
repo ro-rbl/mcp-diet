@@ -130,4 +130,5 @@ python3 -m unittest discover -s tests -v
 ## Related Zero-Dep Local AI Tools
 - **[think-trim](https://github.com/ro-rbl/think-trim)** — Quantify wasted `<think>` tokens across local reasoning models and compute tighter `num_predict` cutoffs.
 - **[sleep-scale](https://github.com/ro-rbl/sleep-scale)** — Local Ollama test-time compute scaling harness (20 Python tasks, 6 strategies, best-draft critic loop).
+- **[cite-or-die](https://github.com/ro-rbl/cite-or-die)** — Local private PDF & records researcher enforcing deterministic verbatim quote verification.
 - **License:** [MIT](LICENSE)
